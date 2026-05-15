@@ -1,0 +1,112 @@
+.about-page {
+  background-color: #f8fafc;
+  color: #111827;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+}
+
+.about-hero h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* CARDS SECTION */
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+
+  padding: 80px 60px;
+}
+
+.about-card {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+}
+
+.about-card h2 {
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+.about-card p {
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+/* WHY US SECTION */
+
+.why-us {
+  padding: 80px 60px;
+  background: #e2e8f0;
+}
+
+.why-us h2 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+}
+
+.why-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.why-box:hover {
+  background: #2563eb;
+  color: white;
+  transform: scale(1.03);
+}
+
+.why-box h3 {
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+  .about-hero h1 {
+    font-size: 40px;
+  }
+
+  .about-cards,
+  .why-us {
+    padding: 60px 20px;
+  }
+
+}
